@@ -1,0 +1,401 @@
+@charset "utf-8";
+/* ====================
+  基本設定
+==================== */
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* ファミマカラー */
+:root{
+    --fm-blue: #0068b7;
+    --fm-green: #00a040;
+    --fm-light: #eef6fc;
+}
+
+/* ====================
+  全体スタイル
+==================== */
+body{
+    color: #222;
+    background-color: #fff;
+    font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", "Meiryo", sans-serif;
+}
+
+/* 青・白・緑のストライプ */
+.stripe{
+    height: 12px;
+    background: linear-gradient(
+        var(--fm-blue) 0 40%,
+        #fff 40% 60%,
+        var(--fm-green) 60% 100%
+    );
+}
+
+/* ====================
+  ヘッダー
+==================== */
+header{
+    background-color: var(--fm-light);
+    padding: 0 0 80px;
+    text-align: center;
+    width: 100%;
+}
+
+/* ロゴ */
+.logo{
+    background-color: #fff;
+    padding: 20px 0;
+    font-size: 36px;
+    font-weight: bold;
+    letter-spacing: 0.02em;
+}
+
+.logo-family{
+    color: var(--fm-blue);
+}
+
+.logo-mart{
+    color: var(--fm-green);
+}
+
+/* コピー全体 */
+.copy{
+    max-width: 1200px;
+    margin: 80px auto 0;
+}
+
+/* コピー見出し */
+.copy h1{
+    font-size: 40px;
+    font-weight: bold;
+    color: var(--fm-blue);
+    margin-bottom: 32px;
+    line-height: 1.4;
+}
+
+/* コピー本文 */
+.copy p{
+    font-size: 16px;
+    color: #333;
+    line-height: 1.75;
+    margin-bottom: 5px;
+}
+
+/* ====================
+  メインセクション
+==================== */
+section{
+    max-width: 1200px;
+    margin: 150px auto;
+}
+
+/* セクション見出し */
+section h2{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* セクション補足ラベル */
+.section-label{
+    font-size: 16px;
+    color: var(--fm-green);
+    letter-spacing: 0.2em;
+    margin-bottom: 10px;
+    display: block;
+}
+
+/* セクションタイトル */
+.section-title{
+    font-size: 28px;
+    font-weight: bold;
+    color: #000;
+}
+
+/* ====================
+  ボタン
+==================== */
+.btn-detail{
+    border: 2px solid var(--fm-blue);
+    background-color: #fff;
+    color: var(--fm-blue);
+    display: block;
+    width: 180px;
+    height: 50px;
+    margin: 40px auto 0;
+    border-radius: 0;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* ボタンホバー時 */
+.btn-detail:hover{
+    background-color: var(--fm-blue);
+    color: #fff;
+}
+
+/* ====================
+  理由カード
+==================== */
+.reason-cards{
+    display: flex;
+    gap: 30px;
+    margin-bottom: 40px;
+    justify-content: center;
+}
+
+/* 理由カード本体 */
+.card-reason{
+    background-color: var(--fm-blue);
+    width: 380px;
+    min-height: 280px;
+    padding: 20px 0;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+}
+
+/* 番号 */
+.card-reason-number{
+    font-size: 60px;
+    font-weight: bold;
+    line-height: 1;
+}
+
+/* 英字ラベル */
+.card-reason-label{
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    margin-bottom: 20px;
+    opacity: 0.85;
+}
+
+/* 説明文 */
+.card-reason-text{
+    font-size: 18px;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+/* ====================
+  サービスセクション
+==================== */
+.func-cards{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+/* サービスカード共通 */
+.card-func{
+    background: var(--fm-light);
+    border-radius: 12px;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+/* 大サイズカード */
+.card-func.large{
+    width: 585px;
+    padding: 30px 40px;
+}
+
+/* 小サイズカード */
+.card-func.small{
+    width: 380px;
+    padding: 30px;
+    gap: 20px;
+}
+
+/* アイコン */
+.card-func-icon{
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+/* 小カード用アイコン */
+.card-func.small .card-func-icon{
+    width: 90px;
+    height: 90px;
+}
+
+/* アイコン画像（透明背景）に丸い色背景を付ける */
+.card-func-icon.blue,
+.card-func-icon.green{
+    padding: 30px;
+    object-fit: contain;
+}
+
+.card-func.small .card-func-icon.blue,
+.card-func.small .card-func-icon.green{
+    padding: 20px;
+}
+
+.card-func-icon.blue{
+    background-color: var(--fm-blue);
+}
+
+.card-func-icon.green{
+    background-color: var(--fm-green);
+}
+
+/* テキスト領域 */
+.card-func-text{
+    flex: 1;
+}
+
+/* サービス名 */
+.card-func-text h3{
+    font-size: 20px;
+    color: var(--fm-blue);
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+/* サービス説明 */
+.card-func-text p{
+    font-size: 15px;
+    color: #000;
+    line-height: 1.75;
+}
+
+/* ====================
+  人気商品
+==================== */
+.logo-corp-cards{
+    border: 2px solid var(--fm-light);
+    border-radius: 12px;
+    padding: 60px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+
+/* 商品カード */
+.card-logo{
+    width: 160px;
+    height: 60px;
+    border: 2px solid var(--fm-green);
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    font-weight: bold;
+    color: var(--fm-green);
+}
+
+/* ====================
+  求人カード
+==================== */
+.recruit-cards{
+    display: flex;
+    gap: 30px;
+    margin-bottom: 40px;
+    justify-content: center;
+}
+
+/* 求人カード本体 */
+.card-recruit{
+    width: 380px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+/* 求人画像 */
+.card-recruit-img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* 求人情報コンテンツ */
+.card-recruit-content{
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: flex-start;
+}
+
+/* タグ */
+.card-recruit-tag{
+    background-color: var(--fm-green);
+    color: #fff;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 4px 12px;
+    border-radius: 12px;
+}
+
+/* 求人タイトル */
+.card-recruit-title{
+    font-size: 20px;
+    color: var(--fm-blue);
+    font-weight: bold;
+    line-height: 1.4;
+    min-height: 56px;
+}
+
+/* 店舗名 */
+.card-recruit-company{
+    font-size: 16px;
+    color: #222;
+    font-weight: bold;
+}
+
+/* 募集詳細 */
+.card-recruit-info{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 0;
+    font-size: 14px;
+    margin-top: 8px;
+    width: 100%;
+}
+
+/* 項目名 */
+.card-recruit-info dt{
+    width: 6em;
+    color: #666;
+}
+
+/* 項目内容 */
+.card-recruit-info dd{
+    width: calc(100% - 6em);
+    font-weight: bold;
+    color: #000;
+}
+
+/* ====================
+  フッター
+==================== */
+footer{
+    background-color: var(--fm-blue);
+    color: #fff;
+    text-align: center;
+    font-size: 14px;
+}
+
+footer p{
+    padding: 40px 20px;
+}
